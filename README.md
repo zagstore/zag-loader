@@ -1,91 +1,104 @@
 <div align="center">
-  <a href="https://zagloader.zagstore.app/">
-    <img src="assets/zag-loader-icon.png" alt="Zag Loader" width="128">
-  </a>
 
-  <h1>Zag Loader</h1>
-  <h3>Your Device. Your Apps.</h3>
-  <p>A native desktop companion for Zag Store.<br>
-  Sign and install iOS apps with your own Apple ID.</p>
+<a href="https://zagloader.zagstore.app/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
+  <img src="assets/readme/hero-light.svg" width="100%" alt="Zag Loader. Your Device. Your Apps. Native desktop companion for Zag Store.">
+</picture>
+</a>
 
-  <p>
-    <a href="https://github.com/zagstore/zag-loader/releases/latest"><img src="https://img.shields.io/badge/Release-1.0.0%20(1)-7868df?style=flat-square" alt="Release 1.0.0 (1)"></a>
-    <img src="https://img.shields.io/badge/macOS-13%2B-454b5c?style=flat-square&logo=apple&logoColor=white" alt="macOS 13 or later">
-    <img src="https://img.shields.io/badge/Architecture-Intel%20%7C%20Apple%20Silicon-454b5c?style=flat-square" alt="Intel and Apple Silicon">
-  </p>
+<br>
 
-  <p>
-    <a href="https://zagstore.app/wp-json/zag-analytics/v1/loader/download"><img src="https://img.shields.io/badge/Download%20for-Intel-2378df?style=for-the-badge&logo=apple&logoColor=white" alt="Download for Intel Macs"></a>
-    <a href="https://zagstore.app/wp-json/zag-analytics/v1/loader/download-arm64"><img src="https://img.shields.io/badge/Download%20for-Apple%20Silicon-7868df?style=for-the-badge&logo=apple&logoColor=white" alt="Download for Apple Silicon Macs"></a>
-  </p>
+[![Latest release](https://img.shields.io/badge/latest-1.0.0%20(1)-4777f8?style=flat-square)](https://github.com/zagstore/zag-loader/releases/latest)
+[![macOS](https://img.shields.io/badge/macOS-13%2B-0f1729?style=flat-square&logo=apple&logoColor=white)](https://zagloader.zagstore.app/)
+[![Apple ID signing](https://img.shields.io/badge/signing-Apple%20ID-bc44e5?style=flat-square)](#your-signing-identity)
 
-  <p><sub>macOS Ventura or later &nbsp;·&nbsp; Windows and Linux coming soon</sub></p>
+[**Website**](https://zagloader.zagstore.app/) &nbsp;·&nbsp; [Zag Store](https://github.com/zagstore/zag-store) &nbsp;·&nbsp; [What's new](https://github.com/zagstore/zag-loader/releases/latest) &nbsp;·&nbsp; [Discord](https://discord.zagstore.app/)
 
-  <p>
-    <a href="https://zagloader.zagstore.app/">Website</a> &nbsp;·&nbsp;
-    <a href="https://github.com/zagstore/zag-loader/releases/latest">What's new</a> &nbsp;·&nbsp;
-    <a href="https://zagstore.app/">Zag Store</a> &nbsp;·&nbsp;
-    <a href="https://discord.zagstore.app/">Discord</a>
-  </p>
+<br>
 
-  <picture>
+[![Intel download](https://img.shields.io/badge/Download-Intel-4777f8?style=for-the-badge&logo=apple&logoColor=white)](https://zagstore.app/wp-json/zag-analytics/v1/loader/download)
+[![Apple Silicon download](https://img.shields.io/badge/Download-Apple%20Silicon-bc44e5?style=for-the-badge&logo=apple&logoColor=white)](https://zagstore.app/wp-json/zag-analytics/v1/loader/download-arm64)
+
+<sub>macOS 13+ &nbsp;·&nbsp; Windows and Linux coming soon</sub>
+
+</div>
+
+<br>
+
+**Your first step into Zag Store.** Zag Loader brings Apple ID signing, device discovery and app installation together in a native desktop companion. Get the latest authenticated Zag Store release onto your iPhone or iPad, or bring your own compatible IPA.
+
+<picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://zagloader.zagstore.app/wp-content/themes/zagstore/assets/images/zloader-window-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="https://zagloader.zagstore.app/wp-content/themes/zagstore/assets/images/zloader-window-light.png">
     <img src="https://zagloader.zagstore.app/wp-content/themes/zagstore/assets/images/zloader-window-light.png" width="900" alt="The native Zag Loader interface, with connected devices and Apple ID signing accounts">
   </picture>
-</div>
 
----
+<p align="center"><sub>The Zag Loader interface in Light and Dark appearance.</sub></p>
 
-## From your desktop to your device.
+<br>
 
-Zag Loader brings device discovery, Apple ID signing and app installation together in one native interface. Install the latest authenticated Zag Store release or choose your own IPA, then continue managing your apps on your iPhone or iPad.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/chapter-01-dark.svg">
+  <img src="assets/readme/chapter-01-light.svg" width="100%" alt="01. From desktop to device. Connect. Sign. Install. Continue in Zag Store.">
+</picture>
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Connect your devices</h3>
-      Discover trusted iPhones and iPads over USB or Wi-Fi, then select the device you want to use.
-    </td>
-    <td width="50%" valign="top">
-      <h3>Your Apple IDs</h3>
-      Sign using your own Apple ID, remember multiple accounts and choose the account for your next installation.
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>Integrated Anisette</h3>
-      Built-in Apple authentication support without relying on a public Anisette server.
-    </td>
-    <td valign="top">
-      <h3>Seamless Signing Setup</h3>
-      Transfer your supported Apple ID signing setup to Zag Store during installation.
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>Install your own apps</h3>
-      Import compatible IPA files and manage your App IDs and signing certificates.
-    </td>
-    <td valign="top">
-      <h3>Stay up to date</h3>
-      Signed desktop updates with automatic checks, installation and relaunch.
-    </td>
-  </tr>
+<tr>
+<td width="33%" valign="top">
+
+**01 · Connect**
+
+Discover trusted iPhones and iPads over USB or Wi-Fi. Choose your device.
+
+</td>
+<td width="33%" valign="top">
+
+**02 · Sign**
+
+Choose your Apple ID and complete any required Apple verification.
+
+</td>
+<td width="33%" valign="top">
+
+**03 · Install**
+
+Install the latest Zag Store release or select a compatible IPA.
+
+</td>
+</tr>
 </table>
 
-## Get started
+With supported Signing Setup handoff, Zag Store can receive your Apple ID signing setup from Loader and continue on your device.
 
-1. Download the version of Zag Loader for your Mac from the [official website](https://zagloader.zagstore.app/).
-2. Open Zag Loader, connect and unlock your iPhone or iPad, and complete any required trust or Developer Mode setup.
-3. Select your device and Apple ID, then install Zag Store or choose a compatible IPA.
+[Installation guide →](https://zagloader.zagstore.app/#getting-started)
 
-Apple's signing limits, account verification and device eligibility requirements still apply. See the [official installation guide](https://zagloader.zagstore.app/#getting-started) for more information.
+<br>
 
-> [!NOTE]
-> The initial macOS release is ad-hoc signed and not yet notarised by Apple. macOS 13 is the deployment target; physical testing on Apple Silicon and macOS Ventura is not yet complete.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/chapter-02-dark.svg">
+  <img src="assets/readme/chapter-02-light.svg" width="100%" alt="02. Signing, made personal. Your Apple IDs, certificates and signing setup.">
+</picture>
 
-## Platforms
+### Your signing identity
+
+- **Multiple remembered Apple IDs.** Choose which account you want to use for installation.
+- **Integrated Anisette.** Apple authentication support without relying on a public Anisette server.
+- **Signing Setup handoff.** Transfer supported Apple ID signing setup to Zag Store during installation.
+- **App IDs and certificates.** Manage your signing resources and install compatible custom IPAs.
+
+Apple's account verification, signing limits and device requirements still apply. Zag Loader does not remove iOS signature or provisioning checks.
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/chapter-03-dark.svg">
+  <img src="assets/readme/chapter-03-light.svg" width="100%" alt="03. Built for the desktop. Native macOS. Two architectures. Signed updates.">
+</picture>
+
+**Native SwiftUI.** Light, Dark and System appearance, device discovery and account management in a single window.
+
+**Signed automatic updates.** Check for new desktop releases and install them through the native updater. The initial Intel update path has been verified.
 
 | Platform | Availability |
 | :--- | :--- |
@@ -94,20 +107,59 @@ Apple's signing limits, account verification and device eligibility requirements
 | Windows | Coming soon |
 | Linux | Coming soon |
 
-## Built with Zag Store
+> [!NOTE]
+> The initial macOS release is ad-hoc signed and not yet notarised by Apple. macOS 13 is the deployment target; physical Apple Silicon and Ventura testing remain outstanding.
 
-Zag Loader's application source and shared installer engine are maintained in [zagstore/zag-store](https://github.com/zagstore/zag-store). This repository is its dedicated home for releases, documentation and community feedback.
+<br>
 
-[Exact 1.0.0 release source](https://github.com/zagstore/zag-store/tree/487855f26e471fd978013b48f35a7084d2c20d8d) · [Build instructions](https://github.com/zagstore/zag-store/blob/487855f26e471fd978013b48f35a7084d2c20d8d/tools/zag-loader/README.md) · [Licensing and third-party credits](THIRD-PARTY.md)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/chapter-04-dark.svg">
+  <img src="assets/readme/chapter-04-light.svg" width="100%" alt="04. One ecosystem. Zag Loader and Zag Store, working together.">
+</picture>
 
-## Community
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Have a question or an idea? Join the [Discord community](https://discord.zagstore.app/) or use [GitHub Issues](https://github.com/zagstore/zag-loader/issues/new/choose). For sensitive issues, follow our [security reporting policy](SECURITY.md). See [support guidelines](SUPPORT.md) before sharing logs or screenshots.
+### Zag Loader
+
+Your desktop starting point for Apple ID signing, device discovery and app installation.
+
+[Download Zag Loader →](https://zagloader.zagstore.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### Zag Store
+
+Discover apps and games, manage sources, sign, install and refresh eligible apps on your iPhone or iPad.
+
+[Explore Zag Store →](https://zagstore.app/)
+
+</td>
+</tr>
+</table>
+
+## Source and documentation
+
+Zag Loader's application source and shared installer engine live in [zagstore/zag-store](https://github.com/zagstore/zag-store). This repository is its dedicated home for releases, documentation and community feedback.
+
+| | |
+| --- | --- |
+| [Exact 1.0.0 source revision](https://github.com/zagstore/zag-store/tree/487855f26e471fd978013b48f35a7084d2c20d8d) | Source corresponding to the desktop release |
+| [Desktop build instructions](https://github.com/zagstore/zag-store/blob/487855f26e471fd978013b48f35a7084d2c20d8d/tools/zag-loader/README.md) | Development and build documentation |
+| [Licensing and third-party credits](THIRD-PARTY.md) | Component notices and licensing |
+| [Support](SUPPORT.md) | Help and issue reporting |
+| [Security](SECURITY.md) | Private vulnerability reporting |
+
+## Support the ecosystem
+
+Zag Loader and Zag Store are free to use. If you'd like to help support development, visit the [Zag Store website](https://zagstore.app/) or join our [Discord community](https://discord.zagstore.app/).
 
 ---
 
 <div align="center">
-  <img src="assets/zag-loader-icon.png" width="36" alt="">
-  <p><strong>Zag Loader</strong><br><sub>Part of the Zag Store ecosystem.</sub></p>
-  <p><a href="https://zagloader.zagstore.app/">Website</a> · <a href="https://zagstore.app/">Zag Store</a> · <a href="https://discord.zagstore.app/">Community</a></p>
+<img src="assets/zag-loader-icon.png" width="48" alt="">
+<br>
+<sub><b>Zag Loader</b> · Your Device. Your Apps. · <a href="https://zagloader.zagstore.app/">zagloader.zagstore.app</a></sub>
 </div>
