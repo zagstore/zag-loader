@@ -39,9 +39,9 @@
 **Your first step into Zag Store.** Zag Loader brings Apple ID signing, device discovery and app installation together in a native desktop companion. Get the latest authenticated Zag Store release onto your iPhone or iPad, or bring your own compatible IPA.
 
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://zagloader.zagstore.app/wp-content/themes/zagstore/assets/images/zloader-window-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://zagloader.zagstore.app/wp-content/themes/zagstore/assets/images/zloader-window-light.png">
-    <img src="https://zagloader.zagstore.app/wp-content/themes/zagstore/assets/images/zloader-window-light.png" width="900" alt="The native Zag Loader interface, with connected devices and Apple ID signing accounts">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zloader-window-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/zloader-window-light.png">
+    <img src="assets/readme/zloader-window-light.png" width="900" alt="The native Zag Loader interface, with connected devices and Apple ID signing accounts">
   </picture>
 
 <p align="center"><sub>The Zag Loader interface in Light and Dark appearance.</sub></p>
