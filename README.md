@@ -9,7 +9,7 @@
 
 <br>
 
-[![Latest release](https://img.shields.io/badge/latest-1.0.0%20(1)-4777f8?style=flat-square)](https://github.com/zagstore/zag-loader/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/zagstore/zag-loader?label=latest&color=4777f8&style=flat-square)](https://github.com/zagstore/zag-loader/releases/latest)
 [![macOS](https://img.shields.io/badge/macOS-13%2B-0f1729?style=flat-square&logo=apple&logoColor=white)](https://zagloader.zagstore.app/)
 [![Apple ID signing](https://img.shields.io/badge/signing-Apple%20ID-bc44e5?style=flat-square)](#your-signing-identity)
 
@@ -17,8 +17,18 @@
 
 <br>
 
-[![Intel download](https://img.shields.io/badge/Download-Intel-4777f8?style=for-the-badge&logo=apple&logoColor=white)](https://zagstore.app/wp-json/zag-analytics/v1/loader/download)
-[![Apple Silicon download](https://img.shields.io/badge/Download-Apple%20Silicon-bc44e5?style=for-the-badge&logo=apple&logoColor=white)](https://zagstore.app/wp-json/zag-analytics/v1/loader/download-arm64)
+<a href="https://zagstore.app/wp-json/zag-analytics/v1/loader/download">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/download-intel-dark.svg">
+  <img src="assets/readme/download-intel-light.svg" width="49%" alt="Intel (x86_64) — Download DMG">
+</picture>
+</a>
+<a href="https://zagstore.app/wp-json/zag-analytics/v1/loader/download-arm64">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/download-arm64-dark.svg">
+  <img src="assets/readme/download-arm64-light.svg" width="49%" alt="Apple Silicon (ARM64) — Download DMG">
+</picture>
+</a>
 
 <sub>macOS 13+ &nbsp;·&nbsp; Windows and Linux coming soon</sub>
 
@@ -82,6 +92,11 @@ With supported Signing Setup handoff, Zag Store can receive your Apple ID signin
 
 ### Your signing identity
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/apple-ids-dark.svg">
+  <img src="assets/readme/apple-ids-light.svg" width="100%" alt="One Loader. Multiple Apple IDs. Switch accounts for new installs.">
+</picture>
+
 - **Multiple remembered Apple IDs.** Choose which account you want to use for installation.
 - **Integrated Anisette.** Apple authentication support without relying on a public Anisette server.
 - **Signing Setup handoff.** Transfer supported Apple ID signing setup to Zag Store during installation.
@@ -102,8 +117,8 @@ Apple's account verification, signing limits and device requirements still apply
 
 | Platform | Availability |
 | :--- | :--- |
-| macOS · Intel | [Download DMG](https://zagstore.app/wp-json/zag-analytics/v1/loader/download) |
-| macOS · Apple Silicon | [Download DMG](https://zagstore.app/wp-json/zag-analytics/v1/loader/download-arm64) |
+| macOS · Intel | [Download DMG](https://zagstore.app/wp-json/zag-analytics/v1/loader/download) · [SHA-256](https://zagloader.zagstore.app/downloads/SHA256SUMS) |
+| macOS · Apple Silicon | [Download DMG](https://zagstore.app/wp-json/zag-analytics/v1/loader/download-arm64) · [SHA-256](https://zagloader.zagstore.app/downloads/SHA256SUMS-arm64) |
 | Windows | Coming soon |
 | Linux | Coming soon |
 
@@ -140,6 +155,12 @@ Discover apps and games, manage sources, sign, install and refresh eligible apps
 </tr>
 </table>
 
+## Privacy and your control
+
+Zag Loader uses a secure Apple sign-in prompt, supports local Keychain-backed saved signing credentials and asks before sharing supported Signing Setup with Zag Store. Its integrated Anisette provider does not depend on a public Anisette server. Application usage reporting is optional and can be changed through **Analytics Privacy…**. Website download counts are separate.
+
+[Read the privacy details](PRIVACY.md).
+
 ## Source and documentation
 
 Zag Loader's application source and shared installer engine live in [zagstore/zag-store](https://github.com/zagstore/zag-store). This repository is its dedicated home for releases, documentation and community feedback.
@@ -147,14 +168,15 @@ Zag Loader's application source and shared installer engine live in [zagstore/za
 | | |
 | --- | --- |
 | [Exact 1.0.0 source revision](https://github.com/zagstore/zag-store/tree/487855f26e471fd978013b48f35a7084d2c20d8d) | Source corresponding to the desktop release |
-| [Desktop build instructions](https://github.com/zagstore/zag-store/blob/487855f26e471fd978013b48f35a7084d2c20d8d/tools/zag-loader/README.md) | Development and build documentation |
+| [Desktop build instructions](https://github.com/zagstore/zag-store/blob/487855f26e471fd978013b48f35a7084d2c20d8d/tools/zag-loader/README.md) | Historical development and build notes; some descriptions predate public release |
 | [Licensing and third-party credits](THIRD-PARTY.md) | Component notices and licensing |
 | [Support](SUPPORT.md) | Help and issue reporting |
 | [Security](SECURITY.md) | Private vulnerability reporting |
+| [Privacy](PRIVACY.md) | Sign-in, optional usage statistics and website downloads |
 
 ## Support the ecosystem
 
-Zag Loader and Zag Store are free to use. If you'd like to help support development, visit the [Zag Store website](https://zagstore.app/) or join our [Discord community](https://discord.zagstore.app/).
+Zag Loader and Zag Store are free to use. If you'd like to help support development, visit the [official contribution page](https://zagstore.app/contribute/) or join our [Discord community](https://discord.zagstore.app/).
 
 ---
 

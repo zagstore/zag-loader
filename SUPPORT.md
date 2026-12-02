@@ -1,6 +1,6 @@
 # Zag Loader support
 
-For installation help and general questions, use the [official Zag Loader website](https://zagloader.zagstore.app/) or the [Zag Store Discord community](https://discord.zagstore.app). For reproducible bugs and feature requests, use the [GitHub issue templates](https://github.com/zagstore/zloader/issues/new/choose).
+For installation help and general questions, use the [official Zag Loader website](https://zagloader.zagstore.app/) or the [Zag Store Discord community](https://discord.zagstore.app). For reproducible bugs and feature requests, use the [GitHub issue templates](https://github.com/zagstore/zag-loader/issues/new/choose).
 
 Include the Zag Loader version and build, macOS version, Mac architecture, and whether you connected over USB or Wi-Fi. Remove Apple IDs, passwords, verification codes, signing material and device identifiers from logs and screenshots before sharing them.
 
