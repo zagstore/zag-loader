@@ -46,7 +46,7 @@
     <img src="assets/readme/zloader-window-light.png" width="900" alt="The native Zag Loader interface, with connected devices and Apple ID signing accounts">
   </picture>
 
-<p align="center"><sub>The Zag Loader interface in Light and Dark appearance (illustrative screenshot from an earlier release).</sub></p>
+<p align="center"><sub>Zag Loader 1.1.0 (3) in Light and Dark appearance, with example email addresses.</sub></p>
 
 <br>
 
