@@ -36,7 +36,9 @@
 
 <br>
 
-**Your first step into Zag Store.** Zag Loader brings Apple ID signing, device discovery and app installation together in a native desktop companion. Get the latest authenticated Zag Store release onto your iPhone or iPad, or bring your own compatible IPA.
+**Your device. Your apps.** Zag Loader brings Apple ID signing, device discovery and app installation together in a native macOS companion for **iPhone, iPad and Apple TV**. Install the latest authenticated Zag Store release on your iPhone or iPad, or bring your own compatible iOS, iPadOS or tvOS IPA.
+
+**New in [1.1.0 (3)](https://github.com/zagstore/zag-loader/releases/tag/v1.1.0):** Native wireless Apple TV pairing and sideloading, supported app extensions, in-place reinstallation and updates for imported apps, and redesigned Refraction pairing dialogs.
 
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zloader-window-dark.png">
@@ -44,7 +46,7 @@
     <img src="assets/readme/zloader-window-light.png" width="900" alt="The native Zag Loader interface, with connected devices and Apple ID signing accounts">
   </picture>
 
-<p align="center"><sub>The Zag Loader interface in Light and Dark appearance.</sub></p>
+<p align="center"><sub>The Zag Loader interface in Light and Dark appearance (illustrative screenshot from an earlier release).</sub></p>
 
 <br>
 
@@ -59,7 +61,7 @@
 
 **01 · Connect**
 
-Discover trusted iPhones and iPads over USB or Wi-Fi. Choose your device.
+Discover trusted iPhones and iPads over USB or Wi-Fi, or pair an Apple TV wirelessly. Choose your device.
 
 </td>
 <td width="33%" valign="top">
@@ -73,7 +75,7 @@ Choose your Apple ID and complete any required Apple verification.
 
 **03 · Install**
 
-Install the latest Zag Store release or select a compatible IPA.
+Install the latest Zag Store release on iPhone or iPad, or select a compatible IPA for your chosen device.
 
 </td>
 </tr>
@@ -82,6 +84,17 @@ Install the latest Zag Store release or select a compatible IPA.
 With supported Signing Setup handoff, Zag Store can receive your Apple ID signing setup from Loader and continue on your device.
 
 [Installation guide →](https://zagloader.zagstore.app/#getting-started)
+
+### Apple TV · Native wireless sideloading
+
+- **Pair wirelessly.** Open Settings → Remotes and Devices → Remote App and Devices on your Apple TV, then choose **Pair Apple TV** in Zag Loader. Select your TV and enter the six-digit PIN. The last digit automatically submits the PIN.
+- **Reconnect and manage pairing.** Previously paired Apple TVs reconnect using their saved identity. Use **Pair Again** to recover a stale pairing or **Forget Apple TV…** from the device context menu to remove its local pairing record.
+- **Sign and install.** Select a compatible tvOS IPA and your Apple ID. Zag Loader uses its own native transport and installation engine, with support for signing embedded application extensions.
+- **Reinstall and update.** Replace a compatible previously installed app in place without uninstalling it first. Signing identity and destination checks apply; application data is intended to be preserved.
+- **Refraction pairing experience.** Consistent discovery, selection and PIN dialogs, with a verified success animation and native controls.
+
+> [!NOTE]
+> Apple account and provisioning limits still apply. Top Shelf runtime functionality with a free Apple Developer account is not verified. Automatic tvOS renewal and external certificate signing on tvOS are not included in this release.
 
 <br>
 
@@ -102,7 +115,7 @@ With supported Signing Setup handoff, Zag Store can receive your Apple ID signin
 - **Signing Setup handoff.** Transfer supported Apple ID signing setup to Zag Store during installation.
 - **App IDs and certificates.** Manage your signing resources and install compatible custom IPAs.
 
-Apple's account verification, signing limits and device requirements still apply. Zag Loader does not remove iOS signature or provisioning checks.
+Apple's account verification, signing limits and device requirements still apply. Zag Loader does not remove iOS, iPadOS or tvOS signature or provisioning checks. In-place updates require compatible signing ownership; imported iOS and iPadOS replacements without a matching local signing receipt remain protected.
 
 <br>
 
@@ -113,7 +126,7 @@ Apple's account verification, signing limits and device requirements still apply
 
 **Native SwiftUI.** Light, Dark and System appearance, device discovery and account management in a single window.
 
-**Signed automatic updates.** Check for new desktop releases and install them through the native updater. The initial Intel update path has been verified.
+**Signed automatic updates.** Check for new desktop releases and install them through Sparkle. Separate signed feeds are provided for Intel and Apple Silicon.
 
 | Platform | Availability |
 | :--- | :--- |
@@ -123,7 +136,7 @@ Apple's account verification, signing limits and device requirements still apply
 | Linux | Coming soon |
 
 > [!NOTE]
-> The initial macOS release is ad-hoc signed and not yet notarised by Apple. macOS 13 is the deployment target; physical Apple Silicon and Ventura testing remain outstanding.
+> Zag Loader 1.1.0 (3) is ad-hoc signed and not yet notarised by Apple. Native Intel and ARM64 build and package checks passed. macOS 13 is the deployment target; physical Apple Silicon and Ventura testing remain outstanding.
 
 <br>
 
@@ -167,7 +180,10 @@ Zag Loader's application source and shared installer engine live in [zagstore/za
 
 | | |
 | --- | --- |
-| [Exact 1.0.1 source revision](https://github.com/zagstore/zag-store/tree/bae76147d9ed5f6c0080307488a8c1cf81911d6b) | Source corresponding to the current desktop release |
+| [1.1.0 Intel corresponding source](https://github.com/zagstore/zag-store/tree/2597aee8096fe83892f58d169df9e9c014637595) | Source corresponding to the current Intel release |
+| [1.1.0 Apple Silicon source and build recipes](https://github.com/zagstore/zag-store/tree/c4198ff1ae50b57fdbcc71e6e97e78c8f84a4ae3) | Source and CI configuration for the current ARM64 release |
+| [Native tvOS transport source](https://github.com/zagorskey/IDeviceKit-Zag/tree/d2f04a8165a66439e025835f913d359a63997941) | Pinned corresponding source for Apple TV transport |
+| [Exact 1.0.1 source revision](https://github.com/zagstore/zag-store/tree/bae76147d9ed5f6c0080307488a8c1cf81911d6b) | Previous public release source |
 | [Exact 1.0.0 source revision](https://github.com/zagstore/zag-store/tree/487855f26e471fd978013b48f35a7084d2c20d8d) | Previous public release source |
 | [Desktop build instructions](https://github.com/zagstore/zag-store/blob/487855f26e471fd978013b48f35a7084d2c20d8d/tools/zag-loader/README.md) | Historical development and build notes; some descriptions predate public release |
 | [Licensing and third-party credits](THIRD-PARTY.md) | Component notices and licensing |
