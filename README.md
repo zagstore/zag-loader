@@ -167,7 +167,8 @@ Zag Loader's application source and shared installer engine live in [zagstore/za
 
 | | |
 | --- | --- |
-| [Exact 1.0.0 source revision](https://github.com/zagstore/zag-store/tree/487855f26e471fd978013b48f35a7084d2c20d8d) | Source corresponding to the desktop release |
+| [Exact 1.0.1 source revision](https://github.com/zagstore/zag-store/tree/bae76147d9ed5f6c0080307488a8c1cf81911d6b) | Source corresponding to the current desktop release |
+| [Exact 1.0.0 source revision](https://github.com/zagstore/zag-store/tree/487855f26e471fd978013b48f35a7084d2c20d8d) | Previous public release source |
 | [Desktop build instructions](https://github.com/zagstore/zag-store/blob/487855f26e471fd978013b48f35a7084d2c20d8d/tools/zag-loader/README.md) | Historical development and build notes; some descriptions predate public release |
 | [Licensing and third-party credits](THIRD-PARTY.md) | Component notices and licensing |
 | [Support](SUPPORT.md) | Help and issue reporting |
